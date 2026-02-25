@@ -1,0 +1,1 @@
+{\n  "env": {\n    "API_URL": "https://api.example.com",\n    "ANOTHER_ENV_VAR": "some_value"\n  }\n}
